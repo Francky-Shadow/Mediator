@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Mediator.Light</id>
+    <version>1.0.0</version>
+    <title>Mediator.Light</title>
+    <authors>franc</authors>
+    <owners>franc</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+    <projectUrl>https://example.com/mediator</projectUrl>
+    <repository type="git" url="https://example.com/mediator.git" />
+    <description>Médiateur léger (style MediatR) pour commandes, queries et événements.</description>
+    <summary>Mediator minimal pour .NET 8 avec DI et découverte des handlers.</summary>
+    <releaseNotes>Version initiale.</releaseNotes>
+    <tags>mediator mediatR cqrs requests notifications dotnet di</tags>
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.Extensions.DependencyInjection.Abstractions" version="[8.0.1]" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <!-- Assurez-vous d'avoir construit en Release avant le pack -->
+    <file src="src/Mediator/bin/Release/net8.0/Mediator.dll" target="lib/net8.0/" />
+    <file src="src/Mediator/bin/Release/net8.0/Mediator.pdb" target="lib/net8.0/" />
+    <file src="src/Mediator/bin/Release/net8.0/Mediator.xml" target="lib/net8.0/" />
+  </files>
+</package>
+

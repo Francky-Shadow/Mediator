@@ -1,0 +1,21 @@
+<Project>
+  <PropertyGroup>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)dist</PackageOutputPath>
+
+    <PackageId>Mediator.Light</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>franc</Authors>
+    <Company></Company>
+    <Description>Médiateur léger (style MediatR) pour commandes, queries et événements, avec DI et découverte des handlers.</Description>
+    <PackageTags>mediator;mediatR;cqrs;requests;notifications;dotnet;di</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://example.com/mediator.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+</Project>
+
